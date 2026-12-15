@@ -1,0 +1,35 @@
+# MATLAB/Simulink
+*.slxc
+slprj/
+*.autosave
+*.mex*
+codegen/
+matlab.mat
+
+# CAD/3D Models (heavy raw CAD & duplicate meshes)
+**/F450 assembly.stl
+matlab-work/3d-drone-model/f450-quadcopter-drone-frame-1.snapshot.8/
+matlab-work/3d-drone-model/f450_drone_clean.stl
+
+# Generated reports & cache
+matlab-work/docs/latestReport/
+graphify-out/cache/
+
+# Media & OS
+*.mp4
+*.avi
+.DS_Store
+Thumbs.db
+
+# Local workspace / personal notes / agent tooling (never pushed)
+*.jdb
+*.mldatx.autosave
+_tmp_slx_xml/
+.agents/
+graphify-out/
+drone autopilote MBD.md
+Rapport.md
+Supprimer la mention Gemini.md
+WORK_BOARD.md
+docs/AUDIT_AND_FACT_CHECK.md
+report_latex/
